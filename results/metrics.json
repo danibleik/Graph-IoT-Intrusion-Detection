@@ -1,0 +1,305 @@
+{
+  "flows": 113291,
+  "flows_by_class": {
+    "DDoS": 54996,
+    "DoS": 50020,
+    "Reconnaissance": 7863,
+    "Benign": 405,
+    "Theft": 7
+  },
+  "epochs": 300,
+  "seeds": 3,
+  "test_flows_with_identical_features_in_training": 0.9712,
+  "results": {
+    "E-GraphSAGE, authors' mapping": {
+      "macro_f1": [
+        0.8237,
+        0.0694
+      ],
+      "weighted_f1": [
+        0.9833,
+        0.0006
+      ],
+      "weighted_recall": [
+        0.9831,
+        0.0006
+      ],
+      "weighted_f1_new_flows": [
+        0.7773,
+        0.0104
+      ],
+      "f1_Benign": [
+        0.7775,
+        0.0363
+      ],
+      "f1_DDoS": [
+        0.9946,
+        0.0004
+      ],
+      "f1_DoS": [
+        0.9826,
+        0.0006
+      ],
+      "f1_Reconnaissance": [
+        0.9192,
+        0.0005
+      ],
+      "f1_Theft": [
+        0.4444,
+        0.3143
+      ],
+      "binary_accuracy": [
+        0.9984,
+        0.0002
+      ],
+      "binary_f1": [
+        0.9992,
+        0.0001
+      ],
+      "binary_precision": [
+        0.9993,
+        0.0002
+      ],
+      "detection_rate": [
+        0.9991,
+        0.0001
+      ],
+      "false_alarm_rate": [
+        0.1995,
+        0.0569
+      ]
+    },
+    "E-GraphSAGE, graph kept": {
+      "macro_f1": [
+        0.7004,
+        0.013
+      ],
+      "weighted_f1": [
+        0.9565,
+        0.0009
+      ],
+      "weighted_recall": [
+        0.9518,
+        0.0015
+      ],
+      "weighted_f1_new_flows": [
+        0.7626,
+        0.008
+      ],
+      "f1_Benign": [
+        0.7386,
+        0.0554
+      ],
+      "f1_DDoS": [
+        0.9734,
+        0.0009
+      ],
+      "f1_DoS": [
+        0.9613,
+        0.0006
+      ],
+      "f1_Reconnaissance": [
+        0.8193,
+        0.0124
+      ],
+      "f1_Theft": [
+        0.0094,
+        0.0017
+      ],
+      "binary_accuracy": [
+        0.9979,
+        0.0004
+      ],
+      "binary_f1": [
+        0.999,
+        0.0002
+      ],
+      "binary_precision": [
+        0.9993,
+        0.0002
+      ],
+      "detection_rate": [
+        0.9986,
+        0.0002
+      ],
+      "false_alarm_rate": [
+        0.1885,
+        0.0645
+      ]
+    },
+    "E-GraphSAGE, graph shuffled": {
+      "macro_f1": [
+        0.5053,
+        0.0179
+      ],
+      "weighted_f1": [
+        0.8958,
+        0.0061
+      ],
+      "weighted_recall": [
+        0.861,
+        0.0043
+      ],
+      "weighted_f1_new_flows": [
+        0.6129,
+        0.0111
+      ],
+      "f1_Benign": [
+        0.0614,
+        0.006
+      ],
+      "f1_DDoS": [
+        0.9518,
+        0.0015
+      ],
+      "f1_DoS": [
+        0.8842,
+        0.003
+      ],
+      "f1_Reconnaissance": [
+        0.6225,
+        0.0967
+      ],
+      "f1_Theft": [
+        0.0068,
+        0.0057
+      ],
+      "binary_accuracy": [
+        0.9168,
+        0.0035
+      ],
+      "binary_f1": [
+        0.9565,
+        0.0019
+      ],
+      "binary_precision": [
+        0.999,
+        0.0002
+      ],
+      "detection_rate": [
+        0.9174,
+        0.0035
+      ],
+      "false_alarm_rate": [
+        0.2432,
+        0.0607
+      ]
+    },
+    "Same-size network, no graph": {
+      "macro_f1": [
+        0.6365,
+        0.064
+      ],
+      "weighted_f1": [
+        0.9448,
+        0.0003
+      ],
+      "weighted_recall": [
+        0.9155,
+        0.0017
+      ],
+      "weighted_f1_new_flows": [
+        0.6358,
+        0.0101
+      ],
+      "f1_Benign": [
+        0.069,
+        0.0066
+      ],
+      "f1_DDoS": [
+        0.9946,
+        0.0004
+      ],
+      "f1_DoS": [
+        0.9285,
+        0.0009
+      ],
+      "f1_Reconnaissance": [
+        0.7461,
+        0.0061
+      ],
+      "f1_Theft": [
+        0.4444,
+        0.3143
+      ],
+      "binary_accuracy": [
+        0.9253,
+        0.0041
+      ],
+      "binary_f1": [
+        0.9611,
+        0.0022
+      ],
+      "binary_precision": [
+        0.9991,
+        0.0002
+      ],
+      "detection_rate": [
+        0.9259,
+        0.004
+      ],
+      "false_alarm_rate": [
+        0.2322,
+        0.0507
+      ]
+    },
+    "Extra trees, no graph": {
+      "macro_f1": [
+        0.9167,
+        0.0113
+      ],
+      "weighted_f1": [
+        0.9893,
+        0.0006
+      ],
+      "weighted_recall": [
+        0.9893,
+        0.0006
+      ],
+      "weighted_f1_new_flows": [
+        0.7795,
+        0.0156
+      ],
+      "f1_Benign": [
+        0.941,
+        0.016
+      ],
+      "f1_DDoS": [
+        0.9967,
+        0.0005
+      ],
+      "f1_DoS": [
+        0.9885,
+        0.0005
+      ],
+      "f1_Reconnaissance": [
+        0.9464,
+        0.0018
+      ],
+      "f1_Theft": [
+        0.7111,
+        0.0629
+      ],
+      "binary_accuracy": [
+        0.9996,
+        0.0001
+      ],
+      "binary_f1": [
+        0.9998,
+        0.0001
+      ],
+      "binary_precision": [
+        0.9998,
+        0.0001
+      ],
+      "detection_rate": [
+        0.9998,
+        0.0001
+      ],
+      "false_alarm_rate": [
+        0.0601,
+        0.0302
+      ]
+    }
+  }
+}
